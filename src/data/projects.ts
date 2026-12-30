@@ -27,7 +27,7 @@ export const PROJECTS: Project[] = [
   description:
     'An offline Bible app of 178 wonders and miracles, each with its passage beside the card. Read or listen with highlighted scrolling text, keep verses with colour and notes, share quote images, and browse the full World English Bible. No account, no ads, no tracking.',
   url: 'https://play.google.com/store/apps/details?id=com.raimonvibe.wonders',
-  image: '/images/wondersandhope.webp',
+  image: '/images/wonders-and-hope.webp',
   alt: 'Wonders and Hope Bible app with miracle cards and highlighted scripture',
   buttonText: 'Get it on Play Store',
   siteUrl: '/apps/wonders-and-hope',

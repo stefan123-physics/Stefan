@@ -38,7 +38,7 @@ export default function WondersAndHopeAppPage() {
 
             <span className="image main">
               <Image
-                src="/images/wondersandhope.webp"
+                src="/images/wonders-and-hope.webp"
                 alt="Wonders and Hope Bible app with miracle cards and highlighted scripture"
                 width={966}
                 height={600}

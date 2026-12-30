@@ -33,6 +33,10 @@ export default function Sidebar() {
     event.stopPropagation();
   };
 
+  const closeSidebar = () => {
+    document.getElementById('sidebar')?.classList.add('inactive');
+  };
+
   const handleDropdownToggle = (dropdownName: string) => {
     setOpenDropdowns((prev: Set<string>) => {
       const newSet = new Set(prev);
@@ -54,7 +58,8 @@ export default function Sidebar() {
 
 
   return (
-    <div 
+    <>
+    <div
       id="sidebar" 
       className="inactive"
       onClick={handleSidebarClick}
@@ -98,8 +103,9 @@ export default function Sidebar() {
 
         <SidebarProjects />
       </div>
-
-
     </div>
+    {/* Covers the page while the menu lies over it, so a tap beside the menu closes it */}
+    <div className="sidebar-backdrop" onClick={closeSidebar} aria-hidden="true" />
+    </>
   )
 }
