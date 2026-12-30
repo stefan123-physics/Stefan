@@ -1,79 +1,71 @@
-# 🇪🇺 Website Editorial EU
+<p align="center">
+  <img src="public/images/stefan-share.png" alt="Stefan, a technical researcher in the tech field" width="720">
+</p>
+
+# Stefan
+
+The personal website of Stefan, a technical researcher in the tech field. It shows my projects, Android apps, 3D models and certificates.
+
+**Website:** [stefan.gift](https://stefan.gift)
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Font Awesome](https://img.shields.io/badge/Font%20Awesome-538DD7?style=for-the-badge&logo=fontawesome&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-![EU Next.js Preview](eu-nextjs.png)
+## Features
 
-A modern editorial-style website built with **Next.js**, **Tailwind CSS**, and **TypeScript**. This project is designed for creating sleek, accessible, and fast-loading editorial sites for European content creators, publishers, or organizations.
+- Light and dark themes
+- A guided tour that starts from the Tour button
+- Works on phones, tablets and desktops
+- No analytics and no tracking
+- Exported as a static site, so it can be hosted anywhere
 
-🌍 **Live Website:** [raimonvibe.eu](https://www.raimonvibe.eu/)
----
+## Projects on the site
 
-## ✨  Features
+- [Amsterdam Metro Live](https://amsterdammetro.nl/)
+- [Wonders and Hope](https://play.google.com/store/apps/details?id=com.raimonvibe.wonders)
+- [Gloss: Beautiful Words](https://play.google.com/store/apps/details?id=com.raimonvibe.beautiful_words)
+- [Animal Guesses](https://play.google.com/store/apps/details?id=com.raimonvibe.animalguesses2)
+- [Music Guesses](https://play.google.com/store/apps/details?id=com.raimonvibe.musicguesses)
+- [The Periodic Table](https://periodic-table-eight-swart.vercel.app/)
+- [Prayer-Chat](https://prayer-chat.com/)
+- [Open Cosmology](https://opencosmology.eu/)
 
-- ⚡ Fast and lightweight using Next.js
-- 🎨 Styled with Tailwind CSS and fully responsive
-- 🔤 Multilingual-ready for European audiences
-- 🧩 Modular design system
-- 🛠️ TypeScript for type safety and better DX
-- 🌐 Deployed via Vercel for global speed
+## Run it locally
 
----
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-- Node.js 18+
-- npm or yarn
-
-### Installation
+You need Node.js 20.9 or newer.
 
 ```bash
-git clone https://github.com/raimonvibe/website-editorial-eu.git
-cd website-editorial-eu
+git clone https://github.com/stefan123-physics/Stefan.git
+cd Stefan
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Then open [http://localhost:3000](http://localhost:3000).
 
----
+`npm run build` creates the static site in the `out` folder.
 
-## 🗂️ Project Structure
+## Where things are
 
-- `src/app` – Next.js App Router routes and pages
-- `src/components` – Reusable React components
-- `src/data` – Content and data modules
-- `src/styles` – Global and modular styles
-- `public` – Static assets
+| Folder | Contents |
+|---|---|
+| `src/app` | The pages |
+| `src/components` | Header, menu, footer and guided tour |
+| `src/data` | Projects, app details and tour text |
+| `src/styles` | Styles for both themes |
+| `public` | Images, icons and other static files |
 
----
+## Contributing
 
-## 📦 Deployment
+See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-This project is optimized for deployment on [Vercel](https://vercel.com).
+## Credits
 
----
+Built by [Stefan](https://github.com/stefan123-physics). The design is based on Editorial by [HTML5 UP](https://html5up.net). Demo images come from [Unsplash](https://unsplash.com) and [Pexels](https://www.pexels.com).
 
-## 🤝 Contributing
+## License
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and pull request tips. Good first issues are labeled [`good first issue`](https://github.com/raimonvibe/website-editorial-eu/labels/good%20first%20issue).
-
----
-
-## 🧠 Credits
-
-Built and maintained by [raimonvibe](https://github.com/raimonvibe)
-
----
-
-## 📄 License
-
-MIT License – feel free to use, modify, and share.
+The code is available under the [MIT License](LICENSE).

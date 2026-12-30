@@ -5,8 +5,8 @@ Thanks for helping improve this project. Small, focused PRs are welcome.
 ## Setup
 
 ```bash
-git clone https://github.com/raimonvibe/website-editorial-eu.git
-cd website-editorial-eu
+git clone https://github.com/stefan123-physics/Stefan.git
+cd Stefan
 npm install
 npm run dev
 ```
@@ -30,4 +30,4 @@ Use a short prefix, for example:
 
 ## Good first issues
 
-Look for issues labeled [`good first issue`](https://github.com/raimonvibe/website-editorial-eu/labels/good%20first%20issue).
+Look for issues labeled [`good first issue`](https://github.com/stefan123-physics/Stefan/labels/good%20first%20issue).
