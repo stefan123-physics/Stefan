@@ -64,7 +64,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Credits
 
-Built by [Stefan](https://github.com/stefan123-physics). The design is based on Editorial by [HTML5 UP](https://html5up.net). Demo images come from [Unsplash](https://unsplash.com) and [Pexels](https://www.pexels.com).
+Built by [Stefan](https://github.com/stefan123-physics). The design is based on Editorial by [HTML5 UP](https://html5up.net). Demo images come from [Unsplash](https://unsplash.com) and [Pexels](https://www.pexels.com). The homepage photo of the Milky Way over [Boney Mountain](https://commons.wikimedia.org/wiki/File:Night_Sky_-_Boney_Mountain_%26_Milky_Way_(11074300594).jpg) is in the public domain (Santa Monica Mountains National Recreation Area).
 
 ## License
 

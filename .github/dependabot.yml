@@ -16,6 +16,9 @@ updates:
       # Keep pinned on 5.9.x until the stack is ready.
       - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]
+      # Next.js 16 only supports sass 1.x; sass 2 fails to install.
+      - dependency-name: "sass"
+        update-types: ["version-update:semver-major"]
     groups:
       npm-minor-patch:
         patterns:

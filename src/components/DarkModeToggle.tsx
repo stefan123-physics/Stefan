@@ -15,16 +15,14 @@ export default function DarkModeToggle() {
   }
 
   return (
-    <li>
+    <li className="theme-toggle-item">
       <button
         onClick={handleToggle}
-        className="icon transition-colors duration-200 hover:text-[#f56a6a] !border-0 !outline-0 !bg-transparent"
+        className="theme-toggle"
         aria-label={`Switch to ${resolvedTheme === 'dark' ? 'light' : 'dark'} mode`}
         title={`Switch to ${resolvedTheme === 'dark' ? 'light' : 'dark'} mode`}
-        style={{ border: 'none !important', outline: 'none !important', background: 'transparent !important', borderColor: 'transparent !important' }}
       >
-        <i className={`fas ${resolvedTheme === 'dark' ? 'fa-sun' : 'fa-moon'}`} style={{ fontSize: '1.25em' }}></i>
-        <span className="label">{resolvedTheme === 'dark' ? 'Light' : 'Dark'} Mode</span>
+        <i className={`fas ${resolvedTheme === 'dark' ? 'fa-sun' : 'fa-moon'}`} aria-hidden="true"></i>
       </button>
     </li>
   )

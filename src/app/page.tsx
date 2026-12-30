@@ -29,10 +29,10 @@ export default function Home() {
             </div>
             <div className="banner-visual">
               <Image
-                src="/images/pic12.jpg"
-                alt="Keyboard setup preview"
-                width={1200}
-                height={900}
+                src="/images/milky-way.jpg"
+                alt="Milky Way above Boney Mountain at night"
+                width={1800}
+                height={1350}
                 className="banner-image"
                 priority
               />
