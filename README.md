@@ -32,6 +32,7 @@ The personal website of Stefan, a technical researcher in the tech field. It sho
 - [The Periodic Table](https://periodic-table-eight-swart.vercel.app/)
 - [Prayer-Chat](https://prayer-chat.com/)
 - [Open Cosmology](https://opencosmology.eu/)
+- [Holy Bible Reader](https://bible-old-and-new-testament.vercel.app/)
 
 ## Run it locally
 

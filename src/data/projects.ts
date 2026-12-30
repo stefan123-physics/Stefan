@@ -96,4 +96,13 @@ export const PROJECTS: Project[] = [
     alt: 'Open Cosmology home page with a diagram of the expanding universe',
     buttonText: 'Visit Open Cosmology'
   },
+  {
+    id: 'holy-bible-reader',
+    title: 'Holy Bible Reader',
+    description: 'Read the complete Old and New Testament online in the World English Bible: all 66 books and 1,189 chapters. With full-text search, read-aloud and a guided tour of key events.',
+    url: 'https://bible-old-and-new-testament.vercel.app/',
+    image: '/images/bible.webp',
+    alt: 'Holy Bible Reader home page',
+    buttonText: 'Visit Holy Bible Reader'
+  },
 ];

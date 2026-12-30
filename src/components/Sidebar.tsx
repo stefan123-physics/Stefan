@@ -87,6 +87,7 @@ export default function Sidebar() {
                 <li><a href="https://periodic-table-eight-swart.vercel.app/" target="_blank" rel="noopener noreferrer">The Periodic Table</a></li>
                 <li><a href="https://prayer-chat.com/" target="_blank" rel="noopener noreferrer">Prayer-Chat</a></li>
                 <li><a href="https://opencosmology.eu/" target="_blank" rel="noopener noreferrer">Open Cosmology</a></li>
+                <li><a href="https://bible-old-and-new-testament.vercel.app/" target="_blank" rel="noopener noreferrer">Holy Bible Reader</a></li>
               </ul>
             </li>
             <li><Link href="/contact">Contact</Link></li>
