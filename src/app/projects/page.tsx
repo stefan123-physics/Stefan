@@ -1,5 +1,6 @@
 import { Metadata } from 'next'
 import Image from 'next/image'
+import Link from 'next/link'
 import Header from '@/components/Header'
 import Sidebar from '@/components/Sidebar'
 import { PROJECTS } from '@/data/projects'
@@ -60,6 +61,17 @@ export default function Projects() {
             <div>
               <h2>So, have a look around!</h2>
               <p>Feel free to explore these projects and see what you think. I'm always learning and growing, and these sites are a reflection of that journey. Who knows what I'll be working on next? Stay tuned!</p>
+            </div>
+            <div>
+              <h2>Privacy in my apps</h2>
+              <p>No ads, no tracking and no account needed. Read what each Android app does, and does not do, with your information.</p>
+              <ul className="actions">
+                <li>
+                  <Link href="/apps/privacy" className="button">
+                    All app policies
+                  </Link>
+                </li>
+              </ul>
             </div>
           </section>
         </div>

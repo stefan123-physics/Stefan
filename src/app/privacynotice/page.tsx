@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import Link from 'next/link'
 import Header from '@/components/Header'
 import Sidebar from '@/components/Sidebar'
 import Footer from '@/components/Footer'
@@ -112,20 +113,20 @@ export default function PrivacyNotice() {
             <h2>Mobile apps</h2>
             <p>
               This privacy notice applies to the <strong>Stefan website</strong>. Our Android apps
-              have separate policies:
+              have <Link href="/apps/privacy">separate policies</Link>:
             </p>
             <ul>
               <li>
-                <a href="https://privacy-pages-mu.vercel.app/animal-guesses/privacy/" target="_blank" rel="noopener noreferrer">Animal Guesses privacy policy</a>
+                <Link href="/apps/animal-guesses/privacy">Animal Guesses privacy policy</Link>
               </li>
               <li>
-                <a href="https://privacy-pages-mu.vercel.app/music-guesses/privacy/" target="_blank" rel="noopener noreferrer">Music Guesses privacy policy</a>
+                <Link href="/apps/music-guesses/privacy">Music Guesses privacy policy</Link>
               </li>
               <li>
-                <a href="https://privacy-pages-mu.vercel.app/wonders-and-hope/privacy/" target="_blank" rel="noopener noreferrer">Wonders and Hope privacy policy</a>
+                <Link href="/apps/wonders-and-hope/privacy">Wonders and Hope privacy policy</Link>
               </li>
               <li>
-                <a href="https://privacy-pages-mu.vercel.app/gloss/privacy/" target="_blank" rel="noopener noreferrer">Gloss privacy policy</a>
+                <Link href="/apps/gloss/privacy">Gloss privacy policy</Link>
               </li>
             </ul>
           </section>

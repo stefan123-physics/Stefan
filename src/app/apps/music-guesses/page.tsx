@@ -72,9 +72,9 @@ export default function MusicGuessesAppPage() {
                 </a>
               </li>
               <li>
-                <a href={privacyUrl} target="_blank" rel="noopener noreferrer" className="button">
+                <Link href={privacyUrl} className="button">
                   Privacy policy
-                </a>
+                </Link>
               </li>
             </ul>
 

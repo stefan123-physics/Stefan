@@ -4,7 +4,7 @@ export const WONDERS_AND_HOPE = {
   playStoreUrl:
     'https://play.google.com/store/apps/details?id=com.raimonvibe.wonders',
   sitePath: '/apps/wonders-and-hope',
-  privacyUrl: 'https://privacy-pages-mu.vercel.app/wonders-and-hope/privacy/',
+  privacyUrl: '/apps/wonders-and-hope/privacy/',
   supportEmail: 'hello@stefan.gift',
   wonderCount: 178,
   bibleTranslation: 'World English Bible',

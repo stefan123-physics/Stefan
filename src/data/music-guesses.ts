@@ -4,6 +4,6 @@ export const MUSIC_GUESSES = {
   playStoreUrl:
     'https://play.google.com/store/apps/details?id=com.raimonvibe.musicguesses',
   sitePath: '/apps/music-guesses',
-  privacyUrl: 'https://privacy-pages-mu.vercel.app/music-guesses/privacy/',
+  privacyUrl: '/apps/music-guesses/privacy/',
   supportEmail: 'hello@stefan.gift',
 } as const
