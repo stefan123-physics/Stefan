@@ -27,7 +27,7 @@ export const SCOOTMOBIEL_PRIVACY: SitePrivacy = {
   siteUrl: 'https://scootmobieltocht-hoorn-nl.vercel.app/',
   privacyUrl: '/sites/scootmobieltocht/privacy/',
   image: '/images/privacy/scootmobieltocht.webp',
-  alt: 'Een man op een scootmobiel op een fietspad langs het water, met molens op de achtergrond',
+  alt: 'Het icoon van Scootmobieltocht Hoorn: een blauwe scootmobiel',
   lang: 'nl',
   lastUpdated: '1 januari 2027',
   description:
