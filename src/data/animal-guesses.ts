@@ -5,6 +5,6 @@ export const ANIMAL_GUESSES = {
     'https://play.google.com/store/apps/details?id=com.raimonvibe.animalguesses2',
   sitePath: '/apps/animal-guesses',
   privacyUrl: 'https://privacy-pages-mu.vercel.app/animal-guesses/privacy/',
-  supportEmail: 'raimonflower@gmail.com',
+  supportEmail: 'hello@stefan.gift',
   animalCount: 21,
 } as const

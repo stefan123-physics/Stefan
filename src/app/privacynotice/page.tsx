@@ -47,7 +47,7 @@ export default function PrivacyNotice() {
               <strong>Name:</strong> Stefan<br />
               <strong>Address:</strong> Timpaan 1-B<br />
               <strong>Postal code and city:</strong> 1628 MT Hoorn<br />
-              <strong>Email address:</strong> <a href="mailto:raimonflower@gmail.com">raimonflower@gmail.com</a>
+              <strong>Email address:</strong> <a href="mailto:hello@stefan.gift">hello@stefan.gift</a>
             </p>
 
             <h2>Personal Data That We Process</h2>
@@ -79,7 +79,7 @@ export default function PrivacyNotice() {
 
             <h2>Special and/or Sensitive Personal Data That We Process</h2>
             <p>
-              Our website and/or service does not intend to collect data about website visitors who are younger than 16 years of age unless they have permission from their parents or guardian. However, we cannot check whether a visitor is older than 16. We therefore advise parents to be involved in their children's online activities in order to prevent data about children from being collected without parental consent. If you are convinced that we have collected personal information about a minor without this consent, please contact us at <a href="mailto:raimonflower@gmail.com">raimonflower@gmail.com</a>, and we will delete this information.
+              Our website and/or service does not intend to collect data about website visitors who are younger than 16 years of age unless they have permission from their parents or guardian. However, we cannot check whether a visitor is older than 16. We therefore advise parents to be involved in their children's online activities in order to prevent data about children from being collected without parental consent. If you are convinced that we have collected personal information about a minor without this consent, please contact us at <a href="mailto:hello@stefan.gift">hello@stefan.gift</a>, and we will delete this information.
             </p>
 
             <h2>Cookies and Browser Storage</h2>
@@ -95,7 +95,7 @@ export default function PrivacyNotice() {
               You have the right to access, correct, or delete your personal data. You can do this yourself via the personal settings of your account. Additionally, you have the right to withdraw your consent for data processing or to object to the processing of your personal data by us, and you have the right to data portability. This means that you can submit a request to us to send the personal data we have about you in a computer file to you or another organization named by you.
             </p>
             <p>
-              If you wish to exercise your right to object and/or your right to data portability or if you have other questions/comments about data processing, please send a specific request to <a href="mailto:raimonflower@gmail.com">raimonflower@gmail.com</a>.
+              If you wish to exercise your right to object and/or your right to data portability or if you have other questions/comments about data processing, please send a specific request to <a href="mailto:hello@stefan.gift">hello@stefan.gift</a>.
             </p>
             <p>
               To ensure that the request for access is made by you, we ask you to attach a copy of your identity document to the request. Make sure to black out your passport photo, MRZ (machine readable zone, the strip with numbers at the bottom of the passport), passport number, and Citizen Service Number (BSN) in this copy. This is to protect your privacy. Stefan will respond to your request as soon as possible, but within four weeks at the latest.
@@ -106,7 +106,7 @@ export default function PrivacyNotice() {
 
             <h2>How We Protect Personal Data</h2>
             <p>
-              Stefan takes the protection of your data seriously and takes appropriate measures to prevent abuse, loss, unauthorized access, unwanted disclosure, and unauthorized modification. If you believe that your data is not properly secured or there are indications of abuse, please contact our customer service or at <a href="mailto:raimonflower@gmail.com">raimonflower@gmail.com</a>.
+              Stefan takes the protection of your data seriously and takes appropriate measures to prevent abuse, loss, unauthorized access, unwanted disclosure, and unauthorized modification. If you believe that your data is not properly secured or there are indications of abuse, please contact our customer service or at <a href="mailto:hello@stefan.gift">hello@stefan.gift</a>.
             </p>
 
             <h2>Mobile apps</h2>
