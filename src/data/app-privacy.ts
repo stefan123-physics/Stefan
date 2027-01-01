@@ -3,9 +3,6 @@ import { GLOSS } from './gloss'
 import { MUSIC_GUESSES } from './music-guesses'
 import { WONDERS_AND_HOPE } from './wonders-and-hope'
 
-/** Overview page that lists the privacy policy of every app. */
-export const APP_PRIVACY_PATH = '/apps/privacy/'
-
 export interface AppPrivacy {
   name: string
   /** Name used in the page title and heading, when shorter than the store name. */

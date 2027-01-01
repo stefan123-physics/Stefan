@@ -5,7 +5,7 @@ export const metadata = privacyPolicyMetadata(GLOSS_PRIVACY)
 
 export default function GlossPrivacyPage() {
   return (
-    <PrivacyPolicy app={GLOSS_PRIVACY}>
+    <PrivacyPolicy policy={GLOSS_PRIVACY}>
       <p>
         <strong>App name:</strong> Gloss: Beautiful Words (Gloss)<br />
         <strong>Package name:</strong> <code>com.raimonvibe.beautiful_words</code><br />

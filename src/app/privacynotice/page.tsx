@@ -110,25 +110,12 @@ export default function PrivacyNotice() {
               Stefan takes the protection of your data seriously and takes appropriate measures to prevent abuse, loss, unauthorized access, unwanted disclosure, and unauthorized modification. If you believe that your data is not properly secured or there are indications of abuse, please contact our customer service or at <a href="mailto:hello@stefan.gift">hello@stefan.gift</a>.
             </p>
 
-            <h2>Mobile apps</h2>
+            <h2>My other websites and apps</h2>
             <p>
-              This privacy notice applies to the <strong>Stefan website</strong>. Our Android apps
-              have <Link href="/apps/privacy">separate policies</Link>:
+              This privacy notice applies to the <strong>Stefan website</strong>. My other websites
+              and my Android apps have their own policies, listed on
+              the <Link href="/privacy">privacy and legal page</Link>.
             </p>
-            <ul>
-              <li>
-                <Link href="/apps/animal-guesses/privacy">Animal Guesses privacy policy</Link>
-              </li>
-              <li>
-                <Link href="/apps/music-guesses/privacy">Music Guesses privacy policy</Link>
-              </li>
-              <li>
-                <Link href="/apps/wonders-and-hope/privacy">Wonders and Hope privacy policy</Link>
-              </li>
-              <li>
-                <Link href="/apps/gloss/privacy">Gloss privacy policy</Link>
-              </li>
-            </ul>
           </section>
         </div>
       </div>

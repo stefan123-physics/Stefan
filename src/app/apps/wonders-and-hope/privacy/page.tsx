@@ -5,7 +5,7 @@ export const metadata = privacyPolicyMetadata(WONDERS_AND_HOPE_PRIVACY)
 
 export default function WondersAndHopePrivacyPage() {
   return (
-    <PrivacyPolicy app={WONDERS_AND_HOPE_PRIVACY}>
+    <PrivacyPolicy policy={WONDERS_AND_HOPE_PRIVACY}>
       <p>
         <strong>App name:</strong> Wonders and Hope<br />
         <strong>Package name:</strong> <code>com.raimonvibe.wonders</code><br />

@@ -5,7 +5,7 @@ export const metadata = privacyPolicyMetadata(ANIMAL_GUESSES_PRIVACY)
 
 export default function AnimalGuessesPrivacyPage() {
   return (
-    <PrivacyPolicy app={ANIMAL_GUESSES_PRIVACY}>
+    <PrivacyPolicy policy={ANIMAL_GUESSES_PRIVACY}>
       <p>
         <strong>App name:</strong> Animal Guesses<br />
         <strong>Package name:</strong> <code>com.raimonvibe.animalguesses2</code><br />

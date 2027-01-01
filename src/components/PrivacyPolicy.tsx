@@ -3,20 +3,41 @@ import Image from 'next/image'
 import Link from 'next/link'
 import Header from './Header'
 import Sidebar from './Sidebar'
-import { APP_PRIVACY_PATH, type AppPrivacy } from '@/data/app-privacy'
+import type { AppPrivacy } from '@/data/app-privacy'
+import { PRIVACY_PATH, type SitePrivacy } from '@/data/site-privacy'
 import { SHARE_IMAGE } from '@/data/share'
 
-export function privacyPolicyMetadata(app: AppPrivacy): Metadata {
-  const title = `${app.shortName} Privacy Policy - Stefan`
+type Policy = AppPrivacy | SitePrivacy
+
+const isSite = (policy: Policy): policy is SitePrivacy => 'siteUrl' in policy
+
+const LABELS = {
+  en: {
+    title: (name: string) => `${name} Privacy Policy`,
+    updated: 'Last updated',
+    visit: 'Visit the website',
+    all: 'All privacy policies',
+  },
+  nl: {
+    title: (name: string) => `Privacyverklaring ${name}`,
+    updated: 'Laatst bijgewerkt',
+    visit: 'Naar de website',
+    all: 'Alle privacyverklaringen',
+  },
+}
+
+export function privacyPolicyMetadata(policy: Policy): Metadata {
+  const lang = isSite(policy) ? policy.lang : 'en'
+  const title = `${LABELS[lang].title(policy.shortName)} - Stefan`
 
   return {
     title,
-    description: app.description,
+    description: policy.description,
     openGraph: {
       images: [SHARE_IMAGE],
       title,
-      description: app.description,
-      url: `https://stefan.gift${app.privacyUrl}`,
+      description: policy.description,
+      url: `https://stefan.gift${policy.privacyUrl}`,
       siteName: 'Stefan',
       type: 'website',
     },
@@ -24,36 +45,40 @@ export function privacyPolicyMetadata(app: AppPrivacy): Metadata {
       card: 'summary_large_image',
       images: [SHARE_IMAGE],
       title,
-      description: app.description,
+      description: policy.description,
     },
   }
 }
 
 interface PrivacyPolicyProps {
-  app: AppPrivacy
+  policy: Policy
   children: React.ReactNode
 }
 
-/** The frame around an app's privacy policy. The policy text itself is passed as children. */
-export default function PrivacyPolicy({ app, children }: PrivacyPolicyProps) {
+/** The frame around the privacy policy of an app or a website. The text itself is passed as children. */
+export default function PrivacyPolicy({ policy, children }: PrivacyPolicyProps) {
+  const site = isSite(policy) ? policy : null
+  const lang = site?.lang ?? 'en'
+  const labels = LABELS[lang]
+
   return (
     <div id="wrapper">
       <div id="main">
         <div className="inner">
-          <Header title={app.shortName} />
+          <Header title={policy.shortName} />
 
-          <section>
+          <section lang={lang}>
             <header className="main">
-              <h1>{app.shortName} Privacy Policy</h1>
-              <p>Last updated: {app.lastUpdated}</p>
+              <h1>{labels.title(policy.shortName)}</h1>
+              <p>{labels.updated}: {policy.lastUpdated}</p>
             </header>
 
             <span className="image main">
               <Image
-                src={app.image}
-                alt={app.alt}
-                width={1024}
-                height={500}
+                src={policy.image}
+                alt={policy.alt}
+                width={site ? 1200 : 1024}
+                height={site ? 630 : 500}
                 style={{ width: '100%', height: 'auto' }}
                 priority
               />
@@ -63,19 +88,22 @@ export default function PrivacyPolicy({ app, children }: PrivacyPolicyProps) {
 
             <ul className="actions">
               <li>
-                <Link href={app.sitePath} className="button primary">
-                  About {app.shortName}
-                </Link>
+                {site ? (
+                  <a href={site.siteUrl} className="button primary">
+                    {labels.visit}
+                  </a>
+                ) : (
+                  <Link href={(policy as AppPrivacy).sitePath} className="button primary">
+                    About {policy.shortName}
+                  </Link>
+                )}
               </li>
               <li>
-                <Link href={APP_PRIVACY_PATH} className="button">
-                  All app policies
+                <Link href={PRIVACY_PATH} className="button">
+                  {labels.all}
                 </Link>
               </li>
             </ul>
-            <p>
-              <Link href="/projects">← Back to projects</Link>
-            </p>
           </section>
         </div>
       </div>
