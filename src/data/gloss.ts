@@ -7,6 +7,6 @@ export const GLOSS = {
     'https://play.google.com/store/apps/details?id=com.raimonvibe.beautiful_words',
   sitePath: '/apps/gloss',
   privacyUrl: 'https://privacy-pages-mu.vercel.app/gloss/privacy/',
-  supportEmail: 'raimonflower@gmail.com',
+  supportEmail: 'hello@stefan.gift',
   wordCount: 134,
 } as const

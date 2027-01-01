@@ -47,7 +47,7 @@ export default function LegalNotice() {
             <p>We strive to keep this website running smoothly. However, Stefan takes no responsibility for, and will not be liable for, the website being temporarily unavailable due to technical issues beyond our control.</p>
 
             <h3>Contact us:</h3>
-            <p>Email: <a href="mailto:raimonflower@gmail.com">raimonflower@gmail.com</a></p>
+            <p>Email: <a href="mailto:hello@stefan.gift">hello@stefan.gift</a></p>
             <p>Website: <a href="https://stefan.gift">https://stefan.gift</a></p>
 
             <p>By using our website, you accept our terms of use and privacy policy. The information on this website is intended for general information purposes and is not intended as legal advice. We do not guarantee the accuracy, completeness, or reliability of any information on this website and will not be liable for any errors or omissions.</p>
