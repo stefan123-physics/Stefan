@@ -98,6 +98,7 @@ export default function Sidebar() {
             <li><Link href="/contact">Contact</Link></li>
             <li><Link href="/legalnotice">Legal notice</Link></li>
             <li><Link href="/privacynotice">Privacy notice</Link></li>
+            <li><Link href="/apps/privacy">App privacy policies</Link></li>
           </ul>
         </nav>
 
