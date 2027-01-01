@@ -67,7 +67,7 @@ export default function Projects() {
               <p>No ads, no tracking and no account needed. Read what each Android app does, and does not do, with your information.</p>
               <ul className="actions">
                 <li>
-                  <Link href="/apps/privacy" className="button">
+                  <Link href="/privacy/#apps" className="button">
                     All app policies
                   </Link>
                 </li>

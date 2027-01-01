@@ -61,7 +61,7 @@
     <priority>0.50</priority>
   </url>
   <url>
-    <loc>https://stefan.gift/apps/privacy/</loc>
+    <loc>https://stefan.gift/privacy/</loc>
     <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <priority>0.50</priority>
   </url>
@@ -82,6 +82,36 @@
   </url>
   <url>
     <loc>https://stefan.gift/apps/gloss/privacy/</loc>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://stefan.gift/sites/scootmobieltocht/privacy/</loc>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://stefan.gift/sites/bible/privacy/</loc>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://stefan.gift/sites/wonders-and-hope/privacy/</loc>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://stefan.gift/sites/gloss/privacy/</loc>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://stefan.gift/sites/forty-days/privacy/</loc>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://stefan.gift/sites/periodic-table/privacy/</loc>
     <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <priority>0.50</priority>
   </url>

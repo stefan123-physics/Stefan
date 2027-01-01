@@ -5,7 +5,7 @@ export const metadata = privacyPolicyMetadata(MUSIC_GUESSES_PRIVACY)
 
 export default function MusicGuessesPrivacyPage() {
   return (
-    <PrivacyPolicy app={MUSIC_GUESSES_PRIVACY}>
+    <PrivacyPolicy policy={MUSIC_GUESSES_PRIVACY}>
       <p>
         <strong>App name:</strong> Music Guesses<br />
         <strong>Package name:</strong> <code>com.raimonvibe.musicguesses</code><br />
